@@ -1,0 +1,107 @@
+{
+  "config": {
+    "steps": 1000,
+    "seed": 42,
+    "sequence_length": 64,
+    "batch_size": 16,
+    "lr": 0.003,
+    "hidden": 96,
+    "embedding": 32,
+    "clip": 1.0
+  },
+  "text_sha256": "ca2e25b8e461d834c0dadf32c2a45275f13ab4d5acf4bb1a92ba28f735528b88",
+  "characters": 144519,
+  "split_index": 130067,
+  "validation_unknown_characters": 0,
+  "torch_version": "2.2.2",
+  "parameters": 46986,
+  "history": [
+    {
+      "step": 1,
+      "training_batch_nll": 4.3269500732421875,
+      "validation_nll": 4.254260777367486,
+      "validation_tokens": 14400
+    },
+    {
+      "step": 100,
+      "training_batch_nll": 2.2617180347442627,
+      "validation_nll": 2.338342308998108,
+      "validation_tokens": 14400
+    },
+    {
+      "step": 200,
+      "training_batch_nll": 1.964433193206787,
+      "validation_nll": 2.0393571763568454,
+      "validation_tokens": 14400
+    },
+    {
+      "step": 300,
+      "training_batch_nll": 1.7332944869995117,
+      "validation_nll": 1.8969243658913506,
+      "validation_tokens": 14400
+    },
+    {
+      "step": 400,
+      "training_batch_nll": 1.63681161403656,
+      "validation_nll": 1.8088251786761813,
+      "validation_tokens": 14400
+    },
+    {
+      "step": 500,
+      "training_batch_nll": 1.5931235551834106,
+      "validation_nll": 1.7542613983154296,
+      "validation_tokens": 14400
+    },
+    {
+      "step": 600,
+      "training_batch_nll": 1.661780834197998,
+      "validation_nll": 1.7197672001520792,
+      "validation_tokens": 14400
+    },
+    {
+      "step": 700,
+      "training_batch_nll": 1.538267970085144,
+      "validation_nll": 1.687704447110494,
+      "validation_tokens": 14400
+    },
+    {
+      "step": 800,
+      "training_batch_nll": 1.4259283542633057,
+      "validation_nll": 1.6655339166853163,
+      "validation_tokens": 14400
+    },
+    {
+      "step": 900,
+      "training_batch_nll": 1.5642287731170654,
+      "validation_nll": 1.647949782477485,
+      "validation_tokens": 14400
+    },
+    {
+      "step": 1000,
+      "training_batch_nll": 1.4172711372375488,
+      "validation_nll": 1.6346673393249511,
+      "validation_tokens": 14400
+    }
+  ],
+  "samples": [
+    {
+      "temperature": 0.5,
+      "seed": 42,
+      "prompt": "Alice ",
+      "text": "Alice like the sorderess it was no all a lose to herself all the soon her it was now when she little for songule to see for the song.\n\n\u2018I wish what you know a least she was some of the was in the simple to "
+    },
+    {
+      "temperature": 0.9,
+      "seed": 42,
+      "prompt": "Alice ",
+      "text": "Alice like the streep: and fight was large settice preserals with here child she cahs any fighly,\u2019 said they did never\nfell there howled her; and the enouted! Seecly,\u2019 thought the Queen unting stoping forso"
+    },
+    {
+      "temperature": 1.2,
+      "seed": 42,
+      "prompt": "Alice ",
+      "text": "Alice liftle--\u2019 sfor be the words gardare,\nsotioch preserals with here child she cahs.\n\nAlice looked make on did!\u2019 thought her rush twelf anarked).\n AT OUY?\u2019\ni\nenceasly\nand howle, as\nwowle, and that claw\nsN"
+    }
+  ],
+  "evaluation": "last 10% of this book; no independent corpus or checkpoint selection"
+}

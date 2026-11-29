@@ -1,0 +1,9 @@
+{
+  "title": "Alice's Adventures in Wonderland",
+  "author": "Lewis Carroll",
+  "source": "https://raw.githubusercontent.com/GITenberg/Alice-s-Adventures-in-Wonderland_11/7f18748e114b994d5d9454d5793581bc0b9cf9d7/11-0.txt",
+  "catalog": "https://www.gutenberg.org/ebooks/11",
+  "raw_sha256": "49a0b2726606e1290ac03a63978fa1dd1bd38a8d805704d98265f393533ea094",
+  "body_sha256": "ca2e25b8e461d834c0dadf32c2a45275f13ab4d5acf4bb1a92ba28f735528b88",
+  "characters": 144519
+}
